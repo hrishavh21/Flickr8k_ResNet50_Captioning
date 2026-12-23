@@ -1,0 +1,14 @@
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+checkpoints/
+*.h5
+*.keras
+*.pth
+*.pt
+*.npy
+*.pkl
+data/hf_cache/
+data/processed/

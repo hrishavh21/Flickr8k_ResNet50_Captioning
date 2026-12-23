@@ -12,7 +12,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT_ROOT))
 
 from models.image_caption_model import ImageCaptionModel
-from training.test_full_dataloader import Flickr8kDataset, collate_fn
+from training.dataset import Flickr8kDataset, collate_fn
 
 # Paths
 FULL_DIR = PROJECT_ROOT / "data" / "processed" / "full"
